@@ -1,0 +1,15 @@
+spring:
+  datasource:
+    driver-class-name: com.mysql.cj.jdbc.Driver
+    url: jdbc:mysql://localhost:3306/irrigation?useUnicode=true&characterEncoding=utf8&serverTimezone=GMT%2B8
+    username: root       # 改成你的MySQL用户名
+    password: 123456     # 改成你的MySQL密码
+
+server:
+  port: 8088  # 和你之前的Python后端端口一样，方便前端对接
+
+# 可选：配置MyBatis日志，方便调试SQL
+mybatis:
+  configuration:
+    log-impl: org.apache.ibatis.logging.stdout.StdOutImpl
+    map-underscore-to-camel-case: true  # 开启下划线转驼峰
